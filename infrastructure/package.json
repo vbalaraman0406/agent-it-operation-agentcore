@@ -1,0 +1,24 @@
+{
+  "name": "agent-it-operation-infra",
+  "version": "1.0.0",
+  "description": "CDK infrastructure for multi-agent IT Operations monitoring system",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "cdk": "cdk",
+    "test": "jest",
+    "deploy": "bash deploy-system.sh"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.220.0",
+    "constructs": "^10.4.0",
+    "source-map-support": "^0.5.21"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/node": "^22.0.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.3.0",
+    "typescript": "^5.7.0"
+  }
+}

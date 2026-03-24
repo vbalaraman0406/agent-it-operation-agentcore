@@ -1,0 +1,43 @@
+# Node
+node_modules/
+dist/
+cdk.out/
+*.js
+!jest.config.js
+*.d.ts
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+*.egg
+.venv/
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CDK
+infrastructure/outputs-*.json
+
+# Secrets — NEVER commit these
+*.pem
+*.key
+.env.local
+.env.production
+
+# Test artifacts
+.coverage
+htmlcov/
+.pytest_cache/
